@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selector</title>
+    <style>
+        /* .boxes::first-line{
+            color: blue;
+            background-color: aqua;
+        } */
+
+        /* .boxes *{
+        background-color: cadetblue;
+        color: brown;
+        } */
+
+        [data-color="primary"]{
+        margin: 17px;
+        } 
+
+        p, a, .box, [data-color="primary"]{
+        margin: 17px;
+        }/*grouping selector*/
+
+        /* .box:nth-child(even){
+            background-color: chartreuse;
+            color: black;
+        } */
+
+        /* .box:nth-last-child(1){
+            background-color: aqua;
+            color: brown;
+        } */
+
+        .boxes::after{
+            content: "Hey this is web developer";
+            color: brown;
+        }
+        .boxes::before{
+             content: "Hey this is web developer";
+            color: rgb(42, 54, 165);
+        }
+        ::selection{
+            background-color: rgb(72, 180, 29);
+            color: aqua;
+        }
+
+        .box::first-letter{
+            color: coral;
+            background-color: cyan;
+            font-size: 27px;
+        }
+        
+        input::placeholder{
+            color: blue;
+            background-color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maxime nostrum molestiae ut eius
+            eligendi consequatur ipsum nisi nemo ratione nihil, tempore aliquam nulla itaque harum repellendus quos eum
+            deleniti. Repudiandae reiciendis, aperiam dolores magnam facilis maxime quos libero iure corporis veniam
+            assumenda incidunt ratione alias voluptatibus, velit dicta voluptates eaque molestias sed. Nihil, at sint
+            dolor sed explicabo dicta reprehenderit, alias inventore voluptatum omnis facere. Ipsum ab dolorem
+            consequuntur accusantium, quibusdam praesentium vel necessitatibus, expedita animi dolorum fuga quae officia
+            tempora delectus explicabo quis! Ullam animi molestias quod eveniet velit, ipsa eos fugit iste eius beatae
+            molestiae ad eum sint.</div>
+        <div class="box">hey i am shriyash</div>
+        <div class="box">hey i am shriyash</div>
+        <input type="text" placeholder="type your text here">
+    </div>
+</body>
+
+</html>
